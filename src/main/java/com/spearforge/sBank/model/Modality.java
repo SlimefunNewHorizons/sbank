@@ -14,6 +14,7 @@ public final class Modality {
         if (w.startsWith("oneblock")) return "oneblock";
         if (w.startsWith("bskyblock")) return "skyblock";
         if (w.startsWith("onechunk")) return "onechunk";
+        if (w.startsWith("towny")) return "towny";
         if (w.startsWith("clasico") || w.startsWith("world_clasico")) return "clasico";
         if (w.startsWith("laboratorio") || w.startsWith("world_lab")) return "laboratorio";
         if (w.equals("spawnwarps")) return "lobby";
